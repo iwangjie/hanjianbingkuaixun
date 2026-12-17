@@ -1,12 +1,12 @@
 [
   {
-    "id": "b05d2358c117",
+    "id": "7038858dd929",
     "category": "行业资讯",
-    "title": "FDA Approves Kindosys as First Treatment for Rare Energy Disorder PDCD",
-    "summary": "## What Is It and Why Does It Matter?\n\nThe FDA has approved Kindosys (sodium dichloroacetate) to treat primary pyruvate dehydrogenase complex deficiency (PDCD). This approval covers both adults and children. Until now, there were no FDA-approved treatments for this rare, life-threatening genetic disease.\n\nPeople with primary PDCD have a problem with how their cells turn food into energy. Because their cells cannot make enough energy, harmful waste builds up in the blood. This lack of energy main",
-    "source": "webmd(webmd.com)",
-    "date": "2026-12-15T17:58:32.000Z",
-    "url": "https://www.webmd.com/drugs/updates/kindosys-pdcd",
+    "title": "How Gene Therapy Is Helping Deaf Children Hear for the First Time | UC San Francisco",
+    "summary": "UC San Francisco researchers helped lay the scientific groundwork for this breakthrough gene therapy to treat otoferlin-related deafness, a condition that affects nearly 200,000 adults and children around the world. The procedure is designed to repair or replace malfunctioning genes when the child is young, thereby allowing them to grow up hearing. Today, clinicians are bringing the gene therapy to children, making UCSF one of the nation’s leading centers for genetic hearing restoration.\n\n...\n\nO",
+    "source": "ucsf.edu(ucsf.edu)",
+    "date": "2026-12-16T20:06:29.000Z",
+    "url": "https://www.ucsf.edu/news/2026/12/433111/how-gene-therapy-helping-deaf-children-hear-first-time",
     "fallback": true
   },
   {
@@ -30,10 +30,20 @@
     "fallback": true
   },
   {
+    "id": "eadfb9b7051f",
+    "category": "行业资讯",
+    "title": "uniQure’s HD Gene Therapy Appears to Slow Decline Over 3 Years",
+    "summary": "Ifezuntirgene inilparvovec (AMT-130), an investigational huntingtin (HTT)-lowering gene therapy, may slow functional and clinical deterioration in people with early Huntington disease (HD). A pooled analysis of year 3 data from 2 phase 1/2 trials of the therapy was published in The Lancet Neurology.\n\nCompared with 940 propensity score-matched controls from the Enroll-HD natural history study, the 17 participants who received high-dose ifezuntirgene inilparvovec showed 75% less deterioration in c",
+    "source": "rarediseaseadvisor(rarediseaseadvisor.com)",
+    "date": "2026-12-16T23:22:17.000Z",
+    "url": "https://www.rarediseaseadvisor.com/news/ifezuntirgene-inilparvovec-slows-clinical-functional-decline-hd-3-years/",
+    "fallback": true
+  },
+  {
     "id": "2f8a40fbdab5",
     "category": "行业资讯",
     "title": "Bitopertin reduces painful reactions in people with rare light sensitivity disorder",
-    "summary": "In a 24-week phase 3 trial of 183 people with protoporphyria, bitopertin lowered protoporphyrin levels and reduced painful light-triggered reactions compared with placebo.\n\n...\n\nPeople with protoporphyrias—rare, inherited disorders that cause severe sensitivity to light—who received the experimental drug bitopertin were significantly less likely to experience painful episodes triggered by light exposure and had lower levels of the chemical that causes these reactions, according to the results of",
+    "summary": "People with protoporphyrias—rare, inherited disorders that cause severe sensitivity to light—who received the experimental drug bitopertin were significantly less likely to experience painful episodes triggered by light exposure and had lower levels of the chemical that causes these reactions, according to the results of a phase 3 trial presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition. It was published simultaneously in the New England Journal of Medicine.",
     "source": "medicalxpress(medicalxpress.com)",
     "date": "2026-12-15T16:20:08.000Z",
     "url": "https://medicalxpress.com/news/2026-12-bitopertin-painful-reactions-people-rare.html",
@@ -43,20 +53,20 @@
     "id": "098a7f7f55cf",
     "category": "行业资讯",
     "title": "First-in-human study demonstrates restoration of missing kidney protein in Alport syndrome | UCL News",
-    "summary": "15 December 2026 \n\nResults from a three-patient Phase 2a trial, published in The Journal of Clinical Investigation, suggest that an investigational drug called exaluren, developed by Eloxx Pharmaceuticals, can bypass faulty genetic instructions known as ‘nonsense mutations’, which tell cells to stop making a protein before it is complete. By helping cells read past these premature stop signals, the drug can restore some production of the missing collagen protein.\n\nThis is the first time a drug h",
+    "summary": "Results from a three-patient Phase 2a trial, published in The Journal of Clinical Investigation, suggest that an investigational drug called exaluren, developed by Eloxx Pharmaceuticals, can bypass faulty genetic instructions known as ‘nonsense mutations’, which tell cells to stop making a protein before it is complete. By helping cells read past these premature stop signals, the drug can restore some production of the missing collagen protein.\n\nThis is the first time a drug has been shown to re",
     "source": "ucl.ac.uk(ucl.ac.uk)",
     "date": "2026-12-15T16:00:00.000Z",
     "url": "https://www.ucl.ac.uk/news/2026/dec/first-human-study-demonstrates-restoration-missing-kidney-protein-alport-syndrome",
     "fallback": true
   },
   {
-    "id": "49d91eb709d6",
+    "id": "4692fe98a9e3",
     "category": "行业资讯",
-    "title": "Early RESTORE Trial Findings Support Kamau’s CRISPR-Based HBB Gene Repair in Sickle Cell Disease - GenomeWeb",
-    "summary": "Early RESTORE\n\n...\n\n# Early RESTORE Trial Findings Support Kamau’s CRISPR-Based HBB Gene Repair in Sickle Cell Disease\n\nExpand\n\nAmerican Society of Hematology 2026 annual meeting. (Alexandra Byrne) \n\nBy Andrea Anderson\n\nDecember 15, 2026 09:35 PM EST",
-    "source": "genomeweb(genomeweb.com)",
-    "date": "2026-12-16T02:35:23.000Z",
-    "url": "https://www.genomeweb.com/precision-medicine/gene-therapy/gnw-ash-restore-kamau-sickle-cell-crispr-repair-20261215/",
+    "title": "CAR T-cell Therapy Results in Mobility Improvement for Patients With Stiff Person Syndrome | Neurology Today",
+    "summary": "Individuals with refractory stiff person syndrome (SPS) who were treated with an experimental CAR T-cell therapy continued to show improvement in mobility, with some no longer relying on their wheelchairs or other walking aids, according to one-year findings from a phase 2 clinical trial.\n\nThe 26 adults enrolled in the study, who hadn't responded to at least one off-label immunomodulatory therapy, received a single infusion of the CAR T-cell therapy, called mivocabtagene autoleucel (miv-cel). A ",
+    "source": "neurologytoday.aan(neurologytoday.aan.com)",
+    "date": "2026-12-17T00:00:00.000Z",
+    "url": "https://neurologytoday.aan.com/doi/full/10.1097/01.wnt.0001302204.08316.87",
     "fallback": true
   },
   {
@@ -65,58 +75,28 @@
     "title": "Krystal Biotech Announces Positive Clinical Results Demonstrating Clinical and Molecular Proof of Concept for KB111 in Patients with Hailey-Hailey Disease | Krystal Biotech, Inc.",
     "summary": "(the “Company”) (NASDAQ: KRYS) today announced a positive clinical update from HALITE-1, the Company’s clinical study evaluating KB111 in patients with Hailey-Hailey disease (HHD). KB111 is an investigational redosable topical genetic medicine designed to increase ATPase secretory pathway Ca²⁺ transporting 1 (ATP2C1) protein expression in the skin thereby addressing the underlying genetic cause of HHD. Following 12 weeks of topical administration of KB111, clinical improvement was observed in al",
     "source": "ir.krystalbio(ir.krystalbio.com)",
-    "date": "2026-12-16T00:00:00.000Z",
+    "date": "2026-12-16T12:00:53.000Z",
     "url": "https://ir.krystalbio.com/news-releases/news-release-details/krystal-biotech-announces-positive-clinical-results",
+    "fallback": true
+  },
+  {
+    "id": "7021872fbe86",
+    "category": "行业资讯",
+    "title": "A First for Sjögrens: FDA Approves First-Ever Systemic Treatment for Sjögren’s Disease | Sjögren’s Foundation",
+    "summary": "Today marks a historic day for the Sjögren’s community. The U.S. Food and Drug Administration (FDA) has approved ianalumab from Novartis, the first FDA-approved systemic treatment specifically for Sjögren’s disease.\n\nIanalumab is a fully human monoclonal antibody with a novel dual mechanism of action that depletes B cells and inhibits their activation and survival via BAFF-R blockade.\n\nFor decades, people living with Sjögren’s have had to rely on treatments that address individual symptoms or me",
+    "source": "sjogrens(sjogrens.org)",
+    "date": "2026-12-16T00:32:07.000Z",
+    "url": "https://sjogrens.org/news/2026/a-first-for-sjogrens-fda-approves-first-ever-systemic-treatment-for-sjogrens-disease",
     "fallback": true
   },
   {
     "id": "63dc515fb8e6",
     "category": "行业资讯",
     "title": "Gene therapy trial offers first clear evidence that Huntington's disease progression can be slowed",
-    "summary": "An investigational gene therapy, delivered directly to the brain, is showing the ability to slow the progression of Huntington's disease three years after administration to patients in a clinical trial. Ifezuntirgene inilparvovec (also known as AMT-130) is an investigational gene therapy candidate that works to inhibit the production of mutant huntingtin protein. The drug is delivered during 10 to 12 hours of brain surgery and is designed to slow the progression of Huntington's disease. In a glo",
+    "summary": "An investigational gene therapy, delivered directly to the brain, is\n\n...\n\nWhile the trial is still ongoing, with participants being followed for 60 months after surgery, an interim analysis of 29 treated participants was conducted in September 2025.",
     "source": "medicalxpress(medicalxpress.com)",
     "date": "2026-12-15T21:40:09.000Z",
     "url": "https://medicalxpress.com/news/2026-12-gene-therapy-trial-evidence-huntington.html",
-    "fallback": true
-  },
-  {
-    "id": "1dbc18541ecb",
-    "category": "行业资讯",
-    "title": "Gene therapy improves signs of a severe genetic form of autism in animal models | Nature",
-    "summary": "Individuals with loss of the SHANK3 gene have severe autism with intellectual disability, and no effective treatment is available. In mice and marmosets with SHANK3 mutations, a single dose of gene therapy improved brain function and behaviour, supporting clinical development.",
-    "source": "自然(Nature)",
-    "date": "2026-12-16T00:00:00.000Z",
-    "url": "https://www.nature.com/articles/d41586-026-03955-7",
-    "fallback": true
-  },
-  {
-    "id": "0de1aff8194c",
-    "category": "行业资讯",
-    "title": "Small molecule drug shows promise in rare genetic disease | Penn Medicine",
-    "summary": "A specially designed small molecule drug could slow or stop organ damage in patients with a rare, incurable genetic disease called retinal vasculopathy with cerebral leukoencephalopathy (RVCL), according to a new preclinical study by researchers from the Perelman School of Medicine at the University of Pennsylvania. Their work, currently in animal models, also points to this type of drug being potentially effective in other diseases that affect multiple organs, which can be difficult for gene th",
-    "source": "pennmedicine(pennmedicine.org)",
-    "date": "2026-12-16T16:34:21.000Z",
-    "url": "https://www.pennmedicine.org/news/small-molecule-drug-shows-promise-in-rare-genetic-disease",
-    "fallback": true
-  },
-  {
-    "id": "3cd43f244bf0",
-    "category": "行业资讯",
-    "title": "Kindosys Becomes First Approved Treatment for PDCD, a Rare Mitochondrial Disorder Affecting About 1,000 Known Americans",
-    "summary": "A motor benefit did appear in the open-label extension that followed. The survival benefit comes from comparing treated patients with matched untreated patients, a design common for ultra-rare diseases, where large randomized trials are hard to fill, but",
-    "source": "medicaldaily(medicaldaily.com)",
-    "date": "2026-12-16T15:42:38.000Z",
-    "url": "https://www.medicaldaily.com/kindosys-fda-approval-pdcd-treatment-482431",
-    "fallback": true
-  },
-  {
-    "id": "f5c379bd7349",
-    "category": "行业资讯",
-    "title": "Rare Disease Drug Approvals Fuel a $1.9 Trillion Pharma Market",
-    "summary": "A one-time gene therapy has changed that routine for some patients. The FDA granted accelerated approval to Ultragenyx's Zenglycos, which delivers the gene for the missing enzyme to the liver. In clinical trials, patients taking the therapy needed an average of 70% less corn starch at night two years later. The U.S. price is $2.7 million per dose. The approved indication covers adults and children aged eight years and older with glycogen storage disease type Ia, as an adjunct to nutritional mana",
-    "source": "genomethods(genomethods.org)",
-    "date": "2026-12-16T02:53:01.000Z",
-    "url": "https://genomethods.org/signal/rare-disease-drug-approvals-fuel-a-1-9-trillion-pharma-market-132687/",
     "fallback": true
   },
   {
@@ -130,23 +110,43 @@
     "fallback": true
   },
   {
-    "id": "91969f90f1f4",
+    "id": "2c4611c3dff1",
     "category": "行业资讯",
-    "title": "FDA signals shift toward smarter rare-disease trial designs | BioBriefs",
-    "summary": "FDA said a new rare disease initiative will foster trial-design innovation, arguing that traditional randomized trials often fail to work for conditions with very small patient pools. The agency framed the change as a response to persistent evidence gaps in rare disease and to the operational realities sponsors face when they cannot recruit to conventional sample-size targets. The initiative signals increasing willingness to consider alternative designs, endpoint strategies and evidentiary pathw",
-    "source": "biobriefs(biobriefs.com)",
-    "date": "2026-12-16T10:33:18.000Z",
-    "url": "https://biobriefs.com/fda-signals-shift-toward-smarter",
+    "title": "Praxis Precision Medicines Provides Regulatory and Clinical",
+    "summary": "BOSTON, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Praxis Precision Medicines, Inc. (NASDAQ: PRAX), a fully integrated, leading central nervous system (CNS) precision neuroscience biopharmaceutical company, provided a regulatory update in relation to FDA review of the NDAs for ulixacaltamide HCl for the treatment of essential tremor, relutrigine in SCN2A and SCN8A DEEs and the EMERALD study.\n\n...\n\n- FDA has issued a complete response letter for the relutrigine New Drug Application for SCN2A and SCN8A DEE",
+    "source": "环球新闻社(GlobeNewswire)",
+    "date": "2026-12-15T23:00:00.000Z",
+    "url": "https://www.globenewswire.com/news-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regulatory-and-clinical-update.html",
     "fallback": true
   },
   {
-    "id": "fe84d352af20",
+    "id": "baf087b0fb68",
     "category": "行业资讯",
-    "title": "Spruce Submits BLA for Tralesinidase Alfa in Sanfilippo Type B | NeurologyLive - Clinical Neurology News and Neurology Expert Insights",
-    "summary": "Tralesinidase alfa (TA-ERT), an investigational enzyme replacement therapy from Spruce Biosciences, is now under FDA review after the company submitted a biologics license application (BLA) for Sanfilippo syndrome type B (MPS IIIB). The filing seeks accelerated approval based on reduction of cerebrospinal fluid heparan sulfate non-reducing end (HS-NRE), a biomarker the FDA has agreed is reasonably likely to predict clinical benefit in this ultra-rare, fatal pediatric neurodegenerative disease. 1",
-    "source": "neurologylive(neurologylive.com)",
-    "date": "2026-12-16T17:00:00.000Z",
-    "url": "https://www.neurologylive.com/view/spruce-submits-bla-tralesinidase-alfa-sanfilippo-type-b",
+    "title": "FDA approves Kindosys, first drug for PDCD | NextGenHealth",
+    "summary": "The US Food and Drug Administration approved Kindosys (sodium dichloroacetate) on 11 December 2026 as the first treatment for primary pyruvate dehydrogenase complex deficiency (PDCD), an inherited disorder that stops cells turning food into usable energy. The oral solution, developed by privately held Saol Therapeutics, is cleared for adults and children. Treated patients, the agency said, had about an 83% lower risk of death over 3.5 years than matched patients who went untreated.\n\nPDCD usually",
+    "source": "nextgen-health(nextgen-health.net)",
+    "date": "2026-12-16T08:00:00.000Z",
+    "url": "https://nextgen-health.net/articles/fda-approves-kindosys-the-first-treatment-for-pdcd-after-its-pivotal-trial-missed",
+    "fallback": true
+  },
+  {
+    "id": "f5c379bd7349",
+    "category": "行业资讯",
+    "title": "Rare Disease Drug Approvals Fuel a $1.9 Trillion Pharma Market",
+    "summary": "For some people born with glycogen storage disease type 1, survival has depended on drinking raw corn starch mixed with water every few hours. The inherited disorder prevents the liver from retrieving stored sugar as glucose, leaving blood sugar vulnerable to sharp drops and, in severe cases, seizures or death.\n\nA one-time gene therapy has changed that routine for some patients. The FDA granted accelerated approval to Ultragenyx's Zenglycos, which delivers the gene for the missing enzyme to the ",
+    "source": "genomethods(genomethods.org)",
+    "date": "2026-12-16T02:53:01.000Z",
+    "url": "https://genomethods.org/signal/rare-disease-drug-approvals-fuel-a-1-9-trillion-pharma-market-132687/",
+    "fallback": true
+  },
+  {
+    "id": "e86f6badbf26",
+    "category": "行业资讯",
+    "title": "Opus Genetics Announces First Participant Dosed in Registrational Phase 3 Trial of OPGx-LCA5 for LCA5-Associated Inherited Retinal Disease (NASDAQ:IRD) | 6ix",
+    "summary": "RESEARCH TRIANGLE PARK, N.C., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Opus Genetics, Inc. (Nasdaq: IRD) (“Opus Genetics” or the “Company”), a clinical-stage biopharmaceutical company developing gene therapies to restore vision and prevent blindness in patients with inherited retinal diseases (IRDs), today announced that the first participant has been dosed in its registrational Phase 3 clinical trial evaluating OPGx-LCA5, the Company’s investigational gene therapy for LCA5-associated IRD.\n\nThe Company",
+    "source": "6ix(6ix.com)",
+    "date": "2026-12-17T12:00:00.000Z",
+    "url": "https://6ix.com/news/opus-genetics-announces-first-participant-dosed-in-registrational-phase-3-trial-of-opgx-lca5-for-lca5-associated-inherited-retinal-disease",
     "fallback": true
   }
 ]
